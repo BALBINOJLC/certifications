@@ -1,0 +1,307 @@
+{
+    "data": {
+        "dte_contents": {
+            "46": [],
+            "56": [
+                2,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38,
+                39,
+                40,
+                41,
+                42,
+                43,
+                44,
+                45,
+                46,
+                47,
+                48,
+                49,
+                50,
+                51,
+                52,
+                53,
+                54,
+                55,
+                56,
+                57,
+                58,
+                59,
+                60,
+                61,
+                62,
+                63,
+                64,
+                65,
+                66,
+                67,
+                68,
+                69,
+                70,
+                71,
+                72,
+                73,
+                74,
+                75,
+                76,
+                77,
+                78,
+                79,
+                80,
+                81,
+                82,
+                83,
+                84,
+                85,
+                86,
+                87,
+                88,
+                89,
+                90,
+                91,
+                92,
+                93,
+                94,
+                95,
+                96,
+                97,
+                98,
+                99
+            ],
+            "61": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38,
+                39,
+                40,
+                41,
+                42,
+                43,
+                44,
+                45,
+                46,
+                47,
+                48,
+                49,
+                50,
+                51,
+                52,
+                53,
+                54,
+                55,
+                56,
+                57,
+                58,
+                59,
+                60,
+                61,
+                62,
+                63,
+                64,
+                65,
+                66,
+                67,
+                68,
+                69,
+                70,
+                71,
+                72,
+                73,
+                74,
+                75,
+                76,
+                77,
+                78,
+                79,
+                80,
+                81,
+                82,
+                83,
+                84,
+                85,
+                86,
+                87,
+                88,
+                89,
+                90,
+                91,
+                92,
+                93,
+                94,
+                95,
+                96,
+                97,
+                98,
+                99
+            ]
+        }
+    },
+    "folios": {
+        "data": [
+            {
+                "46": {
+                    "NroFolio": 9,
+                    "endFolio": 99,
+                    "xmlBase64": "PD94bWwgdmVyc2lvbj0iMS4wIj8+CjxBVVRPUklaQUNJT04+CjxDQUYgdmVyc2lvbj0iMS4wIj4KPERBPgo8UkU+Nzc2MDM4NjktNTwvUkU+CjxSUz5UUklBTkEgU0lWT1JJIFNQQTwvUlM+CjxURD40NjwvVEQ+CjxSTkc+PEQ+MTwvRD48SD45OTwvSD48L1JORz4KPEZBPjIwMjYtMDItMTM8L0ZBPgo8UlNBUEs+PE0+eGJEY09sc0ZqVGllZk1GYTh6Q2RkYi9vZ2ZidjAxaW0wOVFYRGc4aE5vMWQzQ2hkdW9FNXFlckxDOFRTUmxLZDNkSHRFcmJGd1BGUndaQVZ5UTYxNFE9PTwvTT48RT5Bdz09PC9FPjwvUlNBUEs+CjxJREs+MTAwPC9JREs+CjwvREE+CjxGUk1BIGFsZ29yaXRtbz0iU0hBMXdpdGhSU0EiPksyS1kvWjVRdlEzUTlSc0hySlhvTW5jOVNpOVQ3Y3VkY2NOZ3RiSVhsQWRUTzdNakRmOXZEYzYrSldtc3o2eGRPemIvTUhSd1diY0dnZ2ZRZWdnMHhBPT08L0ZSTUE+CjwvQ0FGPgo8UlNBU0s+LS0tLS1CRUdJTiBSU0EgUFJJVkFURSBLRVktLS0tLQpNSUlCT3dJQkFBSkJBTVd3M0RwYkJZMDRubnpCV3ZNd25YVy82SUgyNzlOWXB0UFVGdzRQSVRhTlhkd29YYnFCCk9hbnF5d3ZFMGtaU25kM1I3UksyeGNEeFVjR1FGY2tPdGVFQ0FRTUNRUUNEeXoxOFBLNWVKYjc5MWp5aUlHajUKS3BzQlQwcU01Y1NOT0E5ZXRNRFBCN3Z6Zm8rL0UxQWc2Q1VQOTBLcGZYZ3FRc1gxMWpiU1pwMStCVFZvMnRxcgpBaUVBOXpweW9NM3hoR1pEY2hpUzVIVHBCdDVIRmJ1bUd4YXF6YittZ0NHdm9LRUNJUURNdEhmbFRmSzlFa3NoCld6OEoweTFpd0NhdVprOVlicXlYeE9IRmloYk5RUUloQUtUUm9jQ0pTNjJaZ2t3UVllMmpSZ1NVTDJQU2JyeTUKeHpQVkdhckJIOEJyQWlFQWlIaFA3alAzS0xiY3dPZC9XK0llUWRWdkh1N2ZrRW5JWlMzcjJRYTUzaXNDSVFDSApzZGNCL1BLWnJyM1NabkJhOS8zNi84OXFPY1MxcUFDWGE5OXloRzkyanc9PQotLS0tLUVORCBSU0EgUFJJVkFURSBLRVktLS0tLQo8L1JTQVNLPgoKPFJTQVBVQks+LS0tLS1CRUdJTiBQVUJMSUMgS0VZLS0tLS0KTUZvd0RRWUpLb1pJaHZjTkFRRUJCUUFEU1FBd1JnSkJBTVd3M0RwYkJZMDRubnpCV3ZNd25YVy82SUgyNzlOWQpwdFBVRnc0UElUYU5YZHdvWGJxQk9hbnF5d3ZFMGtaU25kM1I3UksyeGNEeFVjR1FGY2tPdGVFQ0FRTT0KLS0tLS1FTkQgUFVCTElDIEtFWS0tLS0tCjwvUlNBUFVCSz4KPC9BVVRPUklaQUNJT04+Cg==",
+                    "initialFolio": 1
+                },
+                "56": {
+                    "NroFolio": 9,
+                    "endFolio": 99,
+                    "xmlBase64": "PD94bWwgdmVyc2lvbj0iMS4wIj8+CjxBVVRPUklaQUNJT04+CjxDQUYgdmVyc2lvbj0iMS4wIj4KPERBPgo8UkU+Nzc2MDM4NjktNTwvUkU+CjxSUz5UUklBTkEgU0lWT1JJIFNQQTwvUlM+CjxURD41NjwvVEQ+CjxSTkc+PEQ+MTwvRD48SD45OTwvSD48L1JORz4KPEZBPjIwMjYtMDItMTM8L0ZBPgo8UlNBUEs+PE0+NWozZzZadldwTTd3czhEYjhlaGJjYzJZZ2J2UU1YK2NvSnZhTDMwMzJGK0NXWXdjTjZBUlM5V29BbWhRaWRtMTN2UXBvNmJqd1Z6RHJzR280MFFESlE9PTwvTT48RT5Bdz09PC9FPjwvUlNBUEs+CjxJREs+MTAwPC9JREs+CjwvREE+CjxGUk1BIGFsZ29yaXRtbz0iU0hBMXdpdGhSU0EiPldjNUFoakQ4TjAvcWJrYWE2OHBYK0pobSt0QnJFaW40VnFJNXpXNlJFUnRsKys1VWNMNTU5NC94Tk5mZjlJSmFNYWVKWTgvTHJLdXhuZ29wNktaNUlnPT08L0ZSTUE+CjwvQ0FGPgo8UlNBU0s+LS0tLS1CRUdJTiBSU0EgUFJJVkFURSBLRVktLS0tLQpNSUlCT2dJQkFBSkJBT1k5NE9tYjFxVE84TFBBMi9Ib1czSE5tSUc3MERGL25LQ2IyaTk5TjloZmdsbU1IRGVnCkVVdlZxQUpvVUluWnRkNzBLYU9tNDhGY3c2N0JxT05FQXlVQ0FRTUNRUUNaZnBYeEVvOFlpZlhOS3oxTDhEejIKaVJCV2ZUVjJWUk1WdlR3ZnFNL2xrNzNIRk9sK2p5L29sNHh6OE1TRktuUGhaMjNqRE5uNEhHc3N6SjM2eTBycgpBaUVBK0ZZSEdEcUxaS2ZZMDFCQzRYOXdXRm9aSzFOY1FSZG10UEh3VnJtYjZpa0NJUUR0V09XbHZ6M2t4eG1DCkJEeElRcW12c3IvWmU3ZGJ0Y3R0K1o1bE1YY29uUUloQUtXT3IyVjhYTzNGT3plSzEwRC9vRHJtdTNJM2t0WVAKbWMzMm9EblJFcHdiQWlFQW5qdER3OVRUN2RvUkFWZ29NQ3h4SDh4LzVsSjZQU1BjOC91KzdpRDZHeE1DSUYybApXYWpndXcwRVhnYU1jcUNyTWhvN2NWaWFCK2xYejVaYUFmQkdXZDRICi0tLS0tRU5EIFJTQSBQUklWQVRFIEtFWS0tLS0tCjwvUlNBU0s+Cgo8UlNBUFVCSz4tLS0tLUJFR0lOIFBVQkxJQyBLRVktLS0tLQpNRm93RFFZSktvWklodmNOQVFFQkJRQURTUUF3UmdKQkFPWTk0T21iMXFUTzhMUEEyL0hvVzNITm1JRzcwREYvCm5LQ2IyaTk5TjloZmdsbU1IRGVnRVV2VnFBSm9VSW5adGQ3MEthT200OEZjdzY3QnFPTkVBeVVDQVFNPQotLS0tLUVORCBQVUJMSUMgS0VZLS0tLS0KPC9SU0FQVUJLPgo8L0FVVE9SSVpBQ0lPTj4K",
+                    "initialFolio": 1
+                },
+                "61": {
+                    "NroFolio": 9,
+                    "endFolio": 99,
+                    "xmlBase64": "PD94bWwgdmVyc2lvbj0iMS4wIj8+CjxBVVRPUklaQUNJT04+CjxDQUYgdmVyc2lvbj0iMS4wIj4KPERBPgo8UkU+Nzc2MDM4NjktNTwvUkU+CjxSUz5UUklBTkEgU0lWT1JJIFNQQTwvUlM+CjxURD42MTwvVEQ+CjxSTkc+PEQ+MTwvRD48SD45OTwvSD48L1JORz4KPEZBPjIwMjYtMDItMTM8L0ZBPgo8UlNBUEs+PE0+eEs3bUpITEsrNVZGZWh2TjVWdHFpaExxU2NTS1U5Vk5hVzN6VEg0bGpXb0hsc0RFNHNHMmljODN0NFBDWXhMVGRaYjNaa0FLaEZweTNtcFQwdHVJVHc9PTwvTT48RT5Bdz09PC9FPjwvUlNBUEs+CjxJREs+MTAwPC9JREs+CjwvREE+CjxGUk1BIGFsZ29yaXRtbz0iU0hBMXdpdGhSU0EiPnVhMWIrMFRoWDhsWmdmamtYRERicFNPRno2aVpudW9BeFNoakxoeWRjeXA3ZDdua2tmZFRUSEwvakY3d0ZTd1NUQnlrMTNNUE44MUhHWUFwNEJwZ3F3PT08L0ZSTUE+CjwvQ0FGPgo8UlNBU0s+LS0tLS1CRUdJTiBSU0EgUFJJVkFURSBLRVktLS0tLQpNSUlCT3dJQkFBSkJBTVN1NWlSeXl2dVZSWG9iemVWYmFvb1M2a25FaWxQVlRXbHQ4MHgrSlkxcUI1YkF4T0xCCnRvblBON2VEd21NUzAzV1c5MlpBQ29SYWN0NXFVOUxiaUU4Q0FRTUNRUUNESDBRWVRJZFNZNE9tdlRQdVBQR3gKWWZHR2d3Ymlqak9ibnFJeS9zT3ptdG1LYVhHNGZRK3Zld2ROaEtqTE1yYW1sL1NCNmtZeDBtMTBoYVJscG43YgpBaUVBNnpYU2JnNmtnVkJSbVg0WE8vSkFqcmZKcGYyYnZ2bzNpN0E1bWRiUzh1VUNJUURXRVZBc1AyR2Rza1VUClJTV0pRQVl5dytsaXBjVGlQMmRDLzJoRFk0N1hJd0loQUp6T2pFbGZHRlkxaTd1cFpOS2hnRjhsTVJsVHZTbjgKSlFmSzBSRTU0ZmREQWlFQWpyWTFjdFRydm5iWXQ0TnVXNEFFSWRmdzdHNkRRWCthTEtwRmdrSmZPaGNDSVFEZgpwS1RTdlNWUW5PUlMxWUpvTzR4QWIyU3RzOGpIMU93RENETWxLN3ZtalE9PQotLS0tLUVORCBSU0EgUFJJVkFURSBLRVktLS0tLQo8L1JTQVNLPgoKPFJTQVBVQks+LS0tLS1CRUdJTiBQVUJMSUMgS0VZLS0tLS0KTUZvd0RRWUpLb1pJaHZjTkFRRUJCUUFEU1FBd1JnSkJBTVN1NWlSeXl2dVZSWG9iemVWYmFvb1M2a25FaWxQVgpUV2x0ODB4K0pZMXFCNWJBeE9MQnRvblBON2VEd21NUzAzV1c5MlpBQ29SYWN0NXFVOUxiaUU4Q0FRTT0KLS0tLS1FTkQgUFVCTElDIEtFWS0tLS0tCjwvUlNBUFVCSz4KPC9BVVRPUklaQUNJT04+Cg==",
+                    "initialFolio": 1
+                }
+            }
+        ]
+    },
+    "keysPdf": {
+        "basic": [
+            "certifications/basic_698f4409294b56.29945409_0.pdf",
+            "certifications/basic_698f44093d4136.46316755_1.pdf",
+            "certifications/basic_698f44094b9249.57014041_2.pdf",
+            "certifications/basic_698f440962d946.31112217_3.pdf",
+            "certifications/basic_698f4409748747.68029712_4.pdf",
+            "certifications/basic_698f44097d9aa7.02615974_5.pdf"
+        ],
+        "simulated": [
+            "certifications/simulated_698f44098a60b4.17075837_0.pdf",
+            "certifications/simulated_698f4409a20ea9.03154764_1.pdf",
+            "certifications/simulated_698f4409aa6bc8.08825984_2.pdf",
+            "certifications/simulated_698f4409c10f32.51732150_3.pdf",
+            "certifications/simulated_698f4409c8fd01.60793280_4.pdf",
+            "certifications/simulated_698f4409d610a3.58776329_5.pdf",
+            "certifications/simulated_698f4409e5f7c7.90120976_6.pdf",
+            "certifications/simulated_698f440a1d0989.51420085_7.pdf",
+            "certifications/simulated_698f440a362641.27427130_8.pdf",
+            "certifications/simulated_698f440a3dd172.40957014_9.pdf",
+            "certifications/simulated_698f440a4c5390.58157843_10.pdf",
+            "certifications/simulated_698f440a5a0c85.40625939_11.pdf",
+            "certifications/simulated_698f440a68a161.20925053_12.pdf",
+            "certifications/simulated_698f440a70adb0.85120498_13.pdf",
+            "certifications/simulated_698f440a78c8d6.21888909_14.pdf",
+            "certifications/simulated_698f440a931fb5.09940026_15.pdf"
+        ]
+    },
+    "txt_file": {
+        "data": {
+            "success": true,
+            "caseTest": "4697739",
+            "detalleDte": {
+                "46": [
+                    {
+                        "PrcItem": 4790,
+                        "QtyItem": 592
+                    },
+                    {
+                        "PrcItem": 2566,
+                        "QtyItem": 29
+                    }
+                ],
+                "56": [
+                    {
+                        "QtyItem": 197
+                    },
+                    {
+                        "QtyItem": 10
+                    }
+                ],
+                "61": [
+                    {
+                        "QtyItem": 197
+                    },
+                    {
+                        "QtyItem": 10
+                    }
+                ]
+            }
+        }
+    },
+    "trackIdBasic": {
+        "track_id": 245639168
+    },
+    "date-verification": {
+        "date": "2026-02-27 09:13:04",
+        "attempts": 0
+    },
+    "trackIdSimulations": {
+        "track_id": 245639172
+    },
+    "getEnterpriseActive": {
+        "data": {
+            "date": "2026-02-13",
+            "enabled": true,
+            "nro_resolucion": "0",
+            "fecha_resolucion": "2026-02-13"
+        }
+    }
+}

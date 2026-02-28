@@ -1,0 +1,178 @@
+{
+  "data": {
+    "dte_contents": {
+      "33": [],
+      "56": [],
+      "61": []
+    }
+  },
+  "folios": {
+    "data": [
+      {
+        "33": {
+          "NroFolio": 1,
+          "endFolio": 99,
+          "xmlBase64": "PD94bWwgdmVyc2lvbj0iMS4wIj8+CjxBVVRPUklaQUNJT04+CjxDQUYgdmVyc2lvbj0iMS4wIj4KPERBPgo8UkU+NzgyNjkxMDgtMjwvUkU+CjxSUz5PSCBOTyBESVNFw5FPIFkgQ09ORkVDQ0nDk04gU1BBPC9SUz4KPFREPjMzPC9URD4KPFJORz48RD4xPC9EPjxIPjk5PC9IPjwvUk5HPgo8RkE+MjAyNi0wMi0yNTwvRkE+CjxSU0FQSz48TT5zb0ZYRGwyZ25pTy9hVXMzSmlET3ppYiswQmhac2c2VWx3enJyeFYydnQ2TFhkeWs5aDg3eVo5RHFPS1ZBTVh1ck4xbElMS3JVYml1d2ppUlVJT25Odz09PC9NPjxFPkF3PT08L0U+PC9SU0FQSz4KPElESz4xMDA8L0lESz4KPC9EQT4KPEZSTUEgYWxnb3JpdG1vPSJTSEExd2l0aFJTQSI+RzMyVHk0ZEszMzRVZFB5TFFpUE5NMVJQL0VuUGdhSmlMV21XS2ZCNDBJNTIreHNIYnFZekVaem81c2VmeGUwbWE2NFNYY2NSR2kxa21oTERuSjU3d2c9PTwvRlJNQT4KPC9DQUY+CjxSU0FTSz4tLS0tLUJFR0lOIFJTQSBQUklWQVRFIEtFWS0tLS0tCk1JSUJPUUlCQUFKQkFMS0JWdzVkb0o0anYybExOeVlnenM0bS90QVlXYklPbEpjTTY2OFZkcjdlaTEzY3BQWWYKTzhtZlE2amlsUURGN3F6ZFpTQ3lxMUc0cnNJNGtWQ0RwemNDQVFNQ1FIY0E1TFErYXhRWDFQRGN6MjdBaWQ3RQpxZUFRTzh3SnVHU3pSOG9PVHlub2xCbjEvQTh3bi9TMXZYZlpFbUxQWDYybTdLYjduQjZKL0VCMmgyaFdzUHNDCklRRHBqWTRTTFE3ZlhSRVZKRTJycEMwYlRDZFlZbEFRUHRFTWNNNmV1eWVUQXdJaEFNT3BYWml5UjJ4OWZaSlEKejAzSVljUGNPNm5ENlREbEdLZnd1Q2Q0MmdxOUFpRUFtN08wREI0SjZqNExZMjJKSFJnZUVqTEU1WmJnQ3RTTApYYUNKdnlkdnQxY0NJUUNDY09rUWR0cElVNmtNTmQrSk1FRXRQWDBiMS9ETFEyWEZTeVZ2cGVheDB3SWdaMHpVCmVLOVpaTTRuRGxObVdaYmJyYTZiMVdmTGdpNDU0QW5VcHJJUGNPTT0KLS0tLS1FTkQgUlNBIFBSSVZBVEUgS0VZLS0tLS0KPC9SU0FTSz4KCjxSU0FQVUJLPi0tLS0tQkVHSU4gUFVCTElDIEtFWS0tLS0tCk1Gb3dEUVlKS29aSWh2Y05BUUVCQlFBRFNRQXdSZ0pCQUxLQlZ3NWRvSjRqdjJsTE55WWd6czRtL3RBWVdiSU8KbEpjTTY2OFZkcjdlaTEzY3BQWWZPOG1mUTZqaWxRREY3cXpkWlNDeXExRzRyc0k0a1ZDRHB6Y0NBUU09Ci0tLS0tRU5EIFBVQkxJQyBLRVktLS0tLQo8L1JTQVBVQks+CjwvQVVUT1JJWkFDSU9OPgo=",
+          "initialFolio": 1
+        },
+        "56": {
+          "NroFolio": 1,
+          "endFolio": 99,
+          "xmlBase64": "PD94bWwgdmVyc2lvbj0iMS4wIj8+CjxBVVRPUklaQUNJT04+CjxDQUYgdmVyc2lvbj0iMS4wIj4KPERBPgo8UkU+NzgyNjkxMDgtMjwvUkU+CjxSUz5PSCBOTyBESVNFw5FPIFkgQ09ORkVDQ0nDk04gU1BBPC9SUz4KPFREPjU2PC9URD4KPFJORz48RD4xPC9EPjxIPjk5PC9IPjwvUk5HPgo8RkE+MjAyNi0wMi0yNTwvRkE+CjxSU0FQSz48TT5zWm93Y29DbU9DWm1Bci9XQUZUdHR1NkwySW5YdEl0Z3M5Q04vZlZoaFdyTEVlNjYyQlVTR2tyVzkycFFXbzFFNTRXZTVuYkgzL1lJQ2c3MlVjWUVodz09PC9NPjxFPkF3PT08L0U+PC9SU0FQSz4KPElESz4xMDA8L0lESz4KPC9EQT4KPEZSTUEgYWxnb3JpdG1vPSJTSEExd2l0aFJTQSI+dXErVEpTQWJ1T21WMlIxVllpNnQvV2kxMUk1TVBPaTFJT1VxalhHQjdFVllpV1pKTVNmcEV0VFBiVS9wNzVxaUlVU0NoYVB2VUFWQ0Y1M1VFUDZZRlE9PTwvRlJNQT4KPC9DQUY+CjxSU0FTSz4tLS0tLUJFR0lOIFJTQSBQUklWQVRFIEtFWS0tLS0tCk1JSUJPUUlCQUFKQkFMR2FNSEtBcGpnbVpnSy8xZ0JVN2JidWk5aUoxN1NMWUxQUWpmMzFZWVZxeXhIdXV0Z1YKRWhwSzF2ZHFVRnFOUk9lRm51WjJ4OS8yQ0FvTzlsSEdCSWNDQVFNQ1FIWm15dmNBYnRBWm1WY3FqcXJqU1NTZgpCK1d4T25oYzZ5S0xDVlA0NjY1R0ZXMzZxS2V4K1diRmQzQVFaMGJxZHFIWmJSSm1vaUoyZFlCbkI0Z3BCdHNDCklRRGZlTjExWC9UcVdhckJ1NThvb1RKdWhDNGhMR1pYaDB1NDlFR2RxbzVycXdJaEFNdDBHVWg4bFRHbWQrSVQKc296Tyt5UndrVm9lZG4waytKN1ZNczFhK2c2VkFpRUFsUHMrVGovNG5EdkhLOUpxR3hZaG53TEphM0x1NVFUZApKZmdydm5HMFI4Y0NJUUNIb3J1RnFHTjJidnFXdDh4ZDMxSVlTd3VSYWFSVGJmc1VqaUhlUEthMFl3SWdUUEFECkd6ZmhwWEZFWS9WeGM5VkxNTUFLL2xGbnhVL0NvOHp5Y2VGT2ZDQT0KLS0tLS1FTkQgUlNBIFBSSVZBVEUgS0VZLS0tLS0KPC9SU0FTSz4KCjxSU0FQVUJLPi0tLS0tQkVHSU4gUFVCTElDIEtFWS0tLS0tCk1Gb3dEUVlKS29aSWh2Y05BUUVCQlFBRFNRQXdSZ0pCQUxHYU1IS0FwamdtWmdLLzFnQlU3YmJ1aTlpSjE3U0wKWUxQUWpmMzFZWVZxeXhIdXV0Z1ZFaHBLMXZkcVVGcU5ST2VGbnVaMng5LzJDQW9POWxIR0JJY0NBUU09Ci0tLS0tRU5EIFBVQkxJQyBLRVktLS0tLQo8L1JTQVBVQks+CjwvQVVUT1JJWkFDSU9OPgo=",
+          "initialFolio": 1
+        },
+        "61": {
+          "NroFolio": 1,
+          "endFolio": 99,
+          "xmlBase64": "PD94bWwgdmVyc2lvbj0iMS4wIj8+CjxBVVRPUklaQUNJT04+CjxDQUYgdmVyc2lvbj0iMS4wIj4KPERBPgo8UkU+NzgyNjkxMDgtMjwvUkU+CjxSUz5PSCBOTyBESVNFw5FPIFkgQ09ORkVDQ0nDk04gU1BBPC9SUz4KPFREPjYxPC9URD4KPFJORz48RD4xPC9EPjxIPjk5PC9IPjwvUk5HPgo8RkE+MjAyNi0wMi0yNTwvRkE+CjxSU0FQSz48TT5wZThlWi9QUlY5RysvU1hCeDVYVGI4amhBOG5BTEJKaUlmWGNPMGR6RlI4bDcrY000cUpFekZqRFVReC82anZBb3RRUWt1aHFVWk9VOGZmS25UWjdqUT09PC9NPjxFPkF3PT08L0U+PC9SU0FQSz4KPElESz4xMDA8L0lESz4KPC9EQT4KPEZSTUEgYWxnb3JpdG1vPSJTSEExd2l0aFJTQSI+Umt2KzAyTzRRczcvb0gvRnRGWWxqMWlCaGJCWXMyM3EzTVZ1NXRwajlsUi9PdmRQSWF4UjJ5Y2RRZ3pWMzlTc21QY3ExN1F5RjNZaElCZWFaU2RjMUE9PTwvRlJNQT4KPC9DQUY+CjxSU0FTSz4tLS0tLUJFR0lOIFJTQSBQUklWQVRFIEtFWS0tLS0tCk1JSUJPUUlCQUFKQkFLWHZIbWZ6MFZmUnZ2MGx3Y2VWMDIvSTRRUEp3Q3dTWWlIMTNEdEhjeFVmSmUvbkRPS2kKUk14WXcxRU1mK283d0tMVUVKTG9hbEdUbFBIM3lwMDJlNDBDQVFNQ1FHNmZhWnFpaTQvaEtmNFpLOXBqNGtxRgo2MWZiMVhLMjdCYWo2Q2VFOTJOcEJpajBTQ3BvTmtUOXJ6SFdFcytkMFByd2I2OWtHbXZpbk9TamZXVTZBK3NDCklRRFlZUnlnaXV4dW9IZG5BeHpLK2pPSGJPcnJpQnRuV0NvTkx1M0V5WGgxbFFJaEFNUlJYQUFZR1lURVpOV0QKTHBpNG0zKzlnSDJEdHR0WGxaeHNGTW03NXdBWkFpRUFrRUM5d0Z5ZG54V2s3MWRvaDFGM3I1M3g4bHE4NzVBYwpDTW56MklaUVRtTUNJUUNDNE9nQUVCRURMWmlPVjNSbDBHZXFmbFdwQW5ubmo3a1M4cmlHZlVTcXV3SWdiKzNpCk43c0o1bTZVWHdXaTVNcGFFQUU2R1ZqdU15ZnZsalpEQzZYS09Xcz0KLS0tLS1FTkQgUlNBIFBSSVZBVEUgS0VZLS0tLS0KPC9SU0FTSz4KCjxSU0FQVUJLPi0tLS0tQkVHSU4gUFVCTElDIEtFWS0tLS0tCk1Gb3dEUVlKS29aSWh2Y05BUUVCQlFBRFNRQXdSZ0pCQUtYdkhtZnowVmZSdnYwbHdjZVYwMi9JNFFQSndDd1MKWWlIMTNEdEhjeFVmSmUvbkRPS2lSTXhZdzFFTWYrbzd3S0xVRUpMb2FsR1RsUEgzeXAwMmU0MENBUU09Ci0tLS0tRU5EIFBVQkxJQyBLRVktLS0tLQo8L1JTQVBVQks+CjwvQVVUT1JJWkFDSU9OPgo=",
+          "initialFolio": 1
+        }
+      }
+    ]
+  },
+  "txt_file": {
+    "data": {
+      "caseTest": "4622460",
+      "detalleDte": {
+        "33": [
+          {
+            "items": [
+              {
+                "DscItem": 0,
+                "PrcItem": 1619,
+                "QtyItem": 136
+              },
+              {
+                "DscItem": 0,
+                "PrcItem": 2651,
+                "QtyItem": 58
+              }
+            ],
+            "descuentos": 0
+          },
+          {
+            "items": [
+              {
+                "DscItem": 5,
+                "PrcItem": 2997,
+                "QtyItem": 377
+              },
+              {
+                "DscItem": 10,
+                "PrcItem": 2058,
+                "QtyItem": 308
+              }
+            ],
+            "descuentos": 0
+          },
+          {
+            "items": [
+              {
+                "DscItem": 0,
+                "PrcItem": 3383,
+                "QtyItem": 30
+              },
+              {
+                "DscItem": 0,
+                "PrcItem": 3181,
+                "QtyItem": 172
+              },
+              {
+                "DscItem": 0,
+                "PrcItem": 34864,
+                "QtyItem": 1
+              }
+            ],
+            "descuentos": 0
+          },
+          {
+            "items": [
+              {
+                "DscItem": 0,
+                "PrcItem": 2824,
+                "QtyItem": 171
+              },
+              {
+                "DscItem": 0,
+                "PrcItem": 2978,
+                "QtyItem": 73
+              },
+              {
+                "DscItem": 0,
+                "PrcItem": 6785,
+                "QtyItem": 2
+              }
+            ],
+            "descuentos": 11
+          }
+        ],
+        "56": [
+          {
+            "referencia": "NOTA DE CREDITO ELECTRONICA CORRESPONDIENTE A"
+          }
+        ],
+        "61": [
+          {
+            "QtyItem": 138
+          },
+          {
+            "QtyItem": 209
+          }
+        ],
+        "libroCompra": {
+          "factura": [
+            {
+              "folio": 234,
+              "montoAfecto": 0,
+              "montoExento": 44328,
+              "observaciones": "FACTURA DEL GIRO CON DERECHO A CREDITO"
+            },
+            {
+              "folio": 781,
+              "montoAfecto": 0,
+              "montoExento": 30063,
+              "observaciones": "FACTURA CON IVA USO COMUN"
+            }
+          ],
+          "notaCredito": [
+            {
+              "folio": 451,
+              "montoAfecto": 0,
+              "montoExento": 2870,
+              "observaciones": "NOTA DE CREDITO POR DESCUENTO A FACTURA 234"
+            },
+            {
+              "folio": 211,
+              "montoAfecto": 0,
+              "montoExento": 7772,
+              "observaciones": "NOTA DE CREDITO POR DESCUENTO FACTURA ELECTRONICA 32"
+            }
+          ],
+          "facturaCompra": [
+            {
+              "folio": 9,
+              "montoAfecto": 0,
+              "montoExento": 10336,
+              "observaciones": "COMPRA CON RETENCION TOTAL DEL IVA"
+            }
+          ],
+          "numeroAtencion": "4622462",
+          "facturaElectronica": [
+            {
+              "folio": 32,
+              "montoAfecto": 10092,
+              "montoExento": 10133,
+              "observaciones": "FACTURA DEL GIRO CON DERECHO A CREDITO"
+            },
+            {
+              "folio": 67,
+              "montoAfecto": 0,
+              "montoExento": 11546,
+              "observaciones": "ENTREGA GRATUITA DEL PROVEEDOR"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
